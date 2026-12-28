@@ -1,3 +1,13 @@
+
+|date: |2026-12-24T09:00:00+07:00|
+|---------|---------|
+|title: |Dart HOME, Dart INTRO, dan Dart GET STARTED|
+|group:|Dart Programming|
+|sorts:| 1|
+|terms:|programing"|
+|owner:|Ideta Aicida Nurhaliza|
+|description:|Dokumentasi lengkap mengenai pengenalan bahasa pemrograman Dart (Dart HOME), sejarah dan fungsi Dart serta alasan penggunaannya (Dart INTRO), dan langkah awal memulai pemrograman Dart melalui instalasi Dart SDK, pembuatan file, serta menjalankan program beserta contoh kode.|
+
 ## DART HOME
 Dart adalah bahasa Flutter, yang membangun aplikasi untuk Android, iOS, web, dan desktop dari satu basis kode.Dart mudah dibaca jika Anda bisa JavaScript, Java, C#, atau Kotlin.
 Null safety dan sistem tipe yang kuat menemukan banyak kesalahan sebelum program berjalan.
