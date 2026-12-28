@@ -1,3 +1,15 @@
+
+|date: |2026-12-24T09:00:00+07:00|
+|----------|----------|
+|title:| "Dart HOME, Dart INTRO, dan Dart SYNTAX"|
+|--------|---------|
+|group:| "Dart Programming"|
+|sorts: |1|
+|terms: |"programing"|
+|owner: |Ideta Aicida Nurhaliza|
+|description: |"Dokumentasi mengenai pengenalan bahasa pemrograman Dart, fungsi dan kegunaannya, serta sintaks dasar Dart beserta contoh penerapannya dalam penulisan kode program."|
+
+
 ## SQL HOME
 SQL (Structured Query Language) adalah bahasa standar untuk menyimpan,memanipulasi, dan mengambil data dalam basis data.Sql dapat digunakan pada berbagai sistem database, seperti MySQL, SQL Server, MS Access, Oeacle, PostgreSQL,dan lainnya.
 
