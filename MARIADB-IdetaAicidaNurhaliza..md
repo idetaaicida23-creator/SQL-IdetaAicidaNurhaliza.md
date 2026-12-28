@@ -7,19 +7,24 @@ MariaDB merupakan pengembangan dari MySQL dan dirancang agar kompatibel dengan b
 MariaDB dapat digunakan untuk berbagai kebutuhan, seperti pengelolaan data mahasiswa, perpustakaan, transaksi, dan informasi lainnya.
 
 ### 5 Contoh MariaDB
-1. Menampilkan versi MariaDB yang sedang digunakan.
+1. Menampilkan versi MariaDB yang sedang digunakan
+
 SELECT VERSION();
 
-2. Menampilkan tanggal saat ini dari sistem database.
+2. Menampilkan tanggal saat ini dari sistem database
+
 SELECT CURDATE();
 
 3. Menampilkan tanggal dan waktu saat ini
+
 SELECT NOW();
 
 4. Menampilkan database yang sedang digunakan
+
 SELECT DATABASE();
 
 5. Menampilkan informasi pengguna yang sedang terhubung
+
 SELECT USER();
 
 ### Bagian 2 - Fitur dan Kegunaan MariaDB
@@ -30,13 +35,16 @@ MariaDB juga dapat digunakan untuk aplikasi berbasis web dan dihubungkan dengan 
 ### 5 Contoh MariaDB
 
 1. Membuat database  untuk menyimpan data perpustakaan
+
 CREATE DATABASE Perpustakaan;
 
 2. Memilih database Perpustakaan untuk digunakan
+
 USE Perpustakaan;
 
 3. Membuat tabel Mahasiswa dengan kolom id dan nama
-'''CREATE TABLE Mahasiswa (
+
+CREATE TABLE Mahasiswa (
 
   id INT,
   
@@ -45,9 +53,11 @@ USE Perpustakaan;
 );
 
 4. Menampilkan daftar tabel dalam database yang aktif
+
 SHOW TABLES;
 
 5. Menampilkan struktur kolom pada tabel Mahasiswa
+
 DESCRIBE Mahasiswa;
 
 ### Bagian 3- Mengunduh MariaDB
@@ -59,18 +69,23 @@ Sebelum mengunduh, pengguna perlu memastikan bahwa perangkat yang digunakan meme
 
 ### 5 Contoh Perintah Persiapan MariaDB
 1. Menampilkan informasi sistem operasi dan kernel
+
 uname -a
 
 2. Menampilkan informasi distribusi dan versi Ubuntu
+
 lsb_release -a
 
 3. Mencari paket MariaDB Server pada sistem berbasis Debian/Ubuntu
+
 apt search mariadb-server
 
 4. Memperbarui daftar paket yang tersedia sebelum instalasi
+
 sudo apt update
 
 5. Mengunduh MariaDB melalui terminal Server pada Ubuntu atau Debian
+
 sudo apt install mariadb-server
 
 ### Bagian 4 - Instalasi MariaDB
@@ -83,18 +98,23 @@ Setelah instalasi selesai, pengguna perlu memastikan bahwa MariaDB Server telah 
 ### 5 Contoh Perintah Instalasi MariaDB
 
 1. Memasang MariaDB Server pada Ubuntu
+
 sudo apt install mariadb-server
 
 2. Memasang MariaDB Server pada sistem Debian
+
 sudo apt install mariadb-server
 
-3. Memasang MariaDB pada macOS menggunakan Homebrew.
+3. Memasang MariaDB pada macOS menggunakan Homebrew
+
 brew install mariadb
 
-4. Menjalankan layanan MariaDB pada sistem Linux yang menggunakan systemd.
+4. Menjalankan layanan MariaDB pada sistem Linux yang menggunakan systemd
+
 sudo systemctl start mariadb
 
 5. Memeriksa status layanan MariaDB sedang berjalan
+
 sudo systemctl status mariadb
 
 ### Bagian 5 - Menghubungkan ke MariaDB
@@ -106,18 +126,23 @@ Koneksi ke MariaDB dapat dilakukan melalui terminal maupun aplikasi pengelola da
 
 ### 5 Contoh Perintah Koneksi MariaDB
 1. Menghubungkan pengguna root ke MariaDB dengan memasukkan kata sandi
+
 mariadb -u root -p
 
 2. Menghubungkan pengguna bernama admin ke MariaDB
+
 mariadb -u admin -p
 
 3. Masuk ke MariaDB sekaligus memilih database Perpustakaan
+
 mariadb -u root -p Perpustakaan
 
 4. Menjalankan query sederhana untuk memastikan koneksi database berfungsi
+
 SELECT 1;
 
 5. Mengakhiri sesi penggunaan MariaDB Client
+
 EXIT;
 
 ### Bagian 6 - Memulai Penggunaan MariaDB
@@ -130,9 +155,11 @@ Tahapan ini merupakan dasar penggunaan MariaDB sebelum mempelajari pengelolaan d
 ### 5 Contoh Penggunaan MariaDB
 
 1. Membuat database baru bernama DataPerpustakaan
+
 CREATE DATABASE DataPerpustakaan;
 
 2. Membuat tabel buku dengan tiga kolom dan id sebagai primary key
+
 CREATE TABLE Buku (
 
   id INT PRIMARY KEY,
@@ -144,14 +171,17 @@ CREATE TABLE Buku (
 );
 
 3.  Menambahkan satu data buku ke dalam tabel
+   
 INSERT INTO Buku
 
 VALUES (1, 'Laskar Pelangi', 'Andrea Hirata');
 
 4. Menampilkan data buku yang tersimpan
+
 SELECT * FROM Buku;
 
 5. Mengubah judul buku dengan ID 1
+6. 
 UPDATE Buku
 
 SET judul = 'Sang Pemimpi'
