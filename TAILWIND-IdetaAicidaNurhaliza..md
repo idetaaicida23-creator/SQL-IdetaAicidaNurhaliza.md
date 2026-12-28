@@ -1,4 +1,15 @@
-## TAILWIND CSS Version 2
+
+
+|date: |2026-12-24T09:00:00+07:00|
+|----------|----------
+|title: |"Tailwind CSS Version 2"|
+|group: |"Web Programming"|
+|sorts:| 1|
+|terms:| "css framework"|
+|owner: |Ideta Aicida Nurhaliza|
+|description:| "Dokumentasi mengenai pengenalan Tailwind CSS versi 2, persiapan instalasi menggunakan Node.js dan NPM, konfigurasi Tailwind CSS, penggunaan direktif CSS, proses pembangunan CSS melalui Tailwind CLI, serta penggunaan Tailwind CSS melalui CDN beserta contoh kode."|
+
+## TAIWIND CSS Version 2
 ### Bagian 1 - Pengenalan Tailwind CSS
 Tailwind CSS adalah framework CSS yang menyediakan berbagai class siap pakai untuk membantu pengembang membuat tampilan website.
 
