@@ -1,4 +1,14 @@
-## NODE.JS
+
+|date: |2026-12-24T09:00:00+07:00|
+|----------|---------|
+|title: |"Node.js HOME, Node.js INTRO, dan Node.js GET STARTED"|
+|group:| "Node.js Programming"|
+|sorts: |1|
+|terms: |"programing"|
+|owner:| Ideta Aicida Nurhaliza|
+|description:|Dokumentasi mengenai pengenalan Node.js, fungsi, keunggulan, pemrograman asinkron, modul bawaan, NPM, serta langkah awal instalasi dan menjalankan program Node.js disertai contoh kode|
+
+### NODE.JS
 Node.js menggunakan model yang didorong oleh peristiwa dan tidak memblokir.Ia dapat menangani banyak koneksi sekaligus tanpa menunggu satu selesai sebelum memulai yang lain.Hal ini membuatnya sangat cocok untuk aplikasi real-time dan situs web dengan trafik tinggi.
 
 Berikut beberapa contoh apa yang bisa Anda bangun dengan Node.js:
