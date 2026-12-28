@@ -1,1 +1,126 @@
-DART
+## DART HOME
+Dart adalah bahasa Flutter, yang membangun aplikasi untuk Android, iOS, web, dan desktop dari satu basis kode.Dart mudah dibaca jika Anda bisa JavaScript, Java, C#, atau Kotlin.
+Null safety dan sistem tipe yang kuat menemukan banyak kesalahan sebelum program berjalan.
+### 5 Contoh DART HOME:
+1. Menampilkan tulisan Hello World
+   
+void main() {
+
+  print('Hello World');
+  
+}
+
+2. Menampilkan nama ke layar
+
+void main() {
+
+  print('Nama saya Aicida');
+  
+}
+
+3. Menampilkan hasil penjumlahan 10 dan 5
+
+void main() {
+
+  print(10 + 5);
+  
+}
+
+4. Menyimpan nama dalam variabel dan menampilkannya
+
+void main() {
+
+  var nama = 'Alya';
+  
+  print(nama);
+  
+}
+
+5. Menampilkan beberapa informasi secara berurutan
+
+void main() {
+
+  print('Program Studi Ilmu Perpustakaan');
+  
+  print('Fakultas Adab dan Humaniora');
+  
+  print('UIN Jakarta');
+  
+}
+
+## DARK INTRO
+Dart adalah bahasa pemrograman yang dibuat oleh Google.Google pertama kali menampilkan Dart pada tahun 2011.Dart 1.0 keluar pada 2013, dan Dart 3 keluar pada 2023.Dart gratis dan open source.
+
+Dart digunakan untuk:
+Aplikasi mobile untuk Android dan iOS, dengan Flutter
+Aplikasi web
+Aplikasi desktop untuk Windows, macOS, dan Linux
+Alat dan server baris perintah
+
+Dark dan Flutter
+Flutter adalah toolkit dari Google untuk membangun aplikasi.Dengan Flutter, Anda menulis satu aplikasi, dan aplikasi itu berjalan di ponsel, browser, dan desktop.Semua aplikasi Flutter ditulis dengan Dart.Inilah alasan utama mengapa banyak orang belajar Dart.
+
+### Alasan menggunkan Dark
+- Dart mudah dibaca, dan sintaksnya mirip JavaScript, Java, dan C#
+- Dart memiliki null safety: kompiler mencegah Anda menggunakan nilai yang hilang () secara tidak sengajanull
+- Dart memiliki sistem tipe yang kuat, sehingga banyak kesalahan ditemukan sebelum program berjalan
+- Dart dapat mengompilasi ke kode native yang cepat, ke JavaScript, dan ke WebAssembly
+- Dart memiliki koleksi paket gratis yang besar di pub.dev
+
+### 5 Contoh DARK INTRO
+1. Menggunakan tipe data String untuk menyimpan teks
+
+void main() {
+   
+  String nama = 'Aicida';
+  
+  print(nama);
+  
+}
+
+
+2. Menggunakan tipe data int untuk menyimpan bilangan bulat
+
+void main() {
+
+  int umur = 20;
+  
+  print(umur);
+  
+}
+
+3. Menggunakan double untuk menyimpan angka desimal
+
+void main() {
+
+  double tinggi = 160.5;
+  
+  print(tinggi);
+  
+}
+
+4. Tanda ? memungkinkan variabel String memiliki nilai null
+
+void main() {
+
+  String? alamat;
+  
+  print(alamat);
+  
+}
+
+5. Menggunakan variabel String dan Boolean untuk menyimpan informasi
+
+void main () {
+
+  String aplikasi = 'Perpustakaan Digital';
+  
+  bool aktif = true;
+
+  print(aplikasi);
+  
+  print(aktif);
+  
+}
+
+## DART GET STARTED
