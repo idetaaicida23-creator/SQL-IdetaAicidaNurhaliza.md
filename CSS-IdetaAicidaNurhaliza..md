@@ -1,3 +1,13 @@
+
+|date:| 2026-12-24T09:00:00+07:00|
+|---------|--------|
+|title:| "CSS (Cascading Style Sheets)"|
+|group: |"Web Programming"|
+|sorts:| 1|
+|terms:| "web design"|
+|owner: |Ideta Aicida Nurhaliza|
+|description:| "Dokumentasi mengenai pengenalan CSS, fungsi dan kegunaannya, CSS Introduction, serta CSS Syntax beserta contoh kode untuk mengatur tampilan, warna, ukuran teks, jenis huruf, dan tata letak halaman website."|
+
 ## CSS HOME
 CSS (Cascading Style Sheets) adalah bahasa yang digunakan untuk mengatur tampilan dan desain halaman web. CSS berfungsi untuk mengatur bagaimana elemen HTML ditampilkan pada layar.
 Dengan CSS, pengembang dapat mengatur warna, ukuran tulisan, jenis huruf, jarak, dan tata letak halaman web.
