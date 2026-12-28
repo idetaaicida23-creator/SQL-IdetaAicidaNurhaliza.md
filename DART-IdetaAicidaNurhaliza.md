@@ -153,4 +153,26 @@ dart run main.dart
 
 4. Membuat program sederhana untuk menampilkan identitas mahasiswa
 
+void main() {
+
+  print('Nama: Aicida');
+  
+  print('Kelas: 3C');
+  
+  print('Jurusan: Ilmu Perpustakaan');
+  
+}
+
+5. Menjalankan operasi penjumlahan menggunakan Dart
+
+void main() {
+
+  int angka1 = 15;
+  
+  int angka2 = 10;
+
+
+  print(angka1 + angka2);
+  
+}
 
