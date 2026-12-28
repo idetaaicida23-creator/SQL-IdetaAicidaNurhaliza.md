@@ -100,7 +100,7 @@ CREATE TABLE Buku (
 
 3. Memasukkan data buku ke dalam tabel
 
-INSERT INTO Buku
+INSERT INTO Buku (ID_Buku, Judul, Penulis)
 
 VALUES (1, 'Hujan' , 'Tere Liye' );
 
@@ -168,7 +168,7 @@ WHERE ID_Buku = 2;
 
 CREATE TAVLE Anggota (
 
-  ID_Anggota ONT,
+  ID_Anggota INT,
 
   Nama VARCHAR(100)
 
