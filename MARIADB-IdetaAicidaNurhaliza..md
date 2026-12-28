@@ -1,3 +1,14 @@
+
+
+|date: |2026-12-24T09:00:00+07:00|
+|---------|---------|
+|title: |"MariaDB"|
+|group:| "Database Programming"|
+|sorts:| 1|
+|terms:| "database"|
+|owner:| Ideta Aicida Nurhaliza|
+|description:| "Dokumentasi mengenai pengenalan MariaDB, fitur dan kegunaannya, proses pengunduhan, instalasi, cara menghubungkan ke database, serta contoh penggunaan perintah SQL untuk mengelola database."|
+
 ## MARIADB
 ### Bagian 1 - Pengenalan MariaDB
 MariaDB adalah sistem manajemen database relasional (Relational Database Management System/RDBMS) yang bersifat open source. MariaDB digunakan untuk menyimpan, mengelola, dan mengambil data menggunakan bahasa SQL.
