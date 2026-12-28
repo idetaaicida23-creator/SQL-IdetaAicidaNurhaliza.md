@@ -124,3 +124,33 @@ void main () {
 }
 
 ## DART GET STARTED
+Jika ingin menjalankan Dart pada komputer sendiri, pengguna perlu menginstal Dart SDK (Software Development Kit). SDK merupakan kumpulan alat yang diperlukan untuk menjalankan dan membangun program.
+
+Instalasi Dart dapat dilakukan melalui beberapa cara:
+- Windows menggunakan Winget.
+- macOS menggunakan Homebrew.
+- Linux mengikuti petunjuk instalasi sesuai sistem operasi.
+Setelah instalasi selesai, pengguna dapat memeriksa versi Dart melalui terminal dengan perintah dart --version.
+
+Program Dart pertama dapat dibuat dalam file bernama main.dart, kemudian dijalankan menggunakan perintah dart run main.dart.
+
+### 5 Contoh DART GET STARTED
+1. Program sederhana untuk menguji apakah Dart dapat dijalankan
+
+void main() {
+
+  print('Hello World');
+  
+}
+
+2. Menampilkan versi Dart SDK yang telah terinstal
+
+dart --version
+
+3. Menjalankan program yang tersimpan dalam file main.dart
+
+dart run main.dart
+
+4. Membuat program sederhana untuk menampilkan identitas mahasiswa
+
+
