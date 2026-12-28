@@ -1,3 +1,13 @@
+
+|date: |2026-12-24T09:00:00+07:00|
+|---------|---------|
+|title: |"Java HOME, Java INTRO, dan Java GET STARTED"|
+|group:| "Java Programming"|
+|sorts:| 1|
+|terms:| "programing"|
+|owner:| Ideta Aicida Nurhaliza|
+|description:|Dokumentasi mengenai pengenalan bahasa pemrograman Java, sejarah dan fungsi Java, serta langkah awal memulai pemrograman Java, dilengkapi dengan penjelasan atribut dan contoh kode.|
+
 ## JAVA HOME
 Java merupakan salah satu bahasa pemrograman yang paling banyak digunakan di dunia. Java dapat dijalankan pada berbagai platform, seperti Windows, Mac, dan Linux.Java menyediakan editor online yang memungkinkan pengguna menulis kode dan melihat hasilnya secara langsung tanpa harus memasang aplikasi tambahan.
 
