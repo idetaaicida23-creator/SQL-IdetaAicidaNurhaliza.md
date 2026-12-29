@@ -160,6 +160,7 @@ p {
   
 }
 
+
 5. Mengatur warna latar belakang, warna teks, ukuran tulisan, dan garis tepi tombol
 
 button {
