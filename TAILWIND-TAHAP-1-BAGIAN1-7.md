@@ -121,10 +121,20 @@ Alur kerja standar Tailwind CSS v2 berbasis NPM adalah: inisialisasi proyek (```
 ## Specifications
 |Aspek|Spesifikasi|
 |---------|--------|
-
 |Framework|Tailwind CSS v2|
 |Runtime Prasyarat|Node.js >= 12.13.0, NPM|
-|Konfigurasi Purge (v2)purge: [...] di tailwind.config.jsPerintah CLInpx tailwindcss -i ... -o ...Distribusi CDNhttps://unpkg.com/tailwindcss@^2/dist/tailwind.min.cssCompatibilityTeknologi / LingkunganStatusCatatanHTML& JavaScriptDidukung penuhClass utility diterapkan langsung ke markup/DOMPostCSS & AutoprefixerDidukung penuhMenambahkan vendor prefix lintas browserNode.js (v12.13.0+)DidukungDiperlukan untuk CLI dan build lokalBrowser ModernDidukung penuhTermasuk dukungan prefix via AutoprefixerCDN (Prototyping)Didukung dengan batasTidak mendukung kustomisasi penuh tailwind.config.js / @apply
+|Konfigurasi Purge (v2)|```purge: [...]``` di ```tailwind.config.js```|
+|Perintah CLI|```npx tailwindcss -i ... -o ...```|
+|Distribusi CDN|```https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css```|
+
+## Compatibility
+|Teknologi / Lingkungan|Status|Catatan|
+|--------|---------|--------|
+|HTML& JavaScript|Didukung penuh|Class utility diterapkan langsung ke markup/DOM|
+|PostCSS & Autoprefixer|Didukung penuh|Menambahkan vendor prefix lintas browser|
+|Node.js (v12.13.0+)|Didukung|Diperlukan untuk CLI dan build lokal|
+|Browser Modern|Didukung penuh|Termasuk dukungan prefix via Autoprefixer|
+|CDN (Prototyping)|Didukung dengan batas|Tidak mendukung kustomisasi penuh ```tailwind.config.js``` /``` @apply```|
 
 ## Reference
 - Tailwind Labs. (n.d.). Installation - Tailwind CSS. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/installation
