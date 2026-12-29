@@ -347,6 +347,7 @@ Penggunaan CDN lebih cocok untuk percobaan sederhana dan demonstrasi. Untuk proy
   
   <p class="text-gray-700">
     
+    
     Temukan berbagai koleksi buku di sini.
     
   </p>
