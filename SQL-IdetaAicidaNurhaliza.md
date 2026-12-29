@@ -168,6 +168,7 @@ WHERE ID_Buku = 2;
 5. CREATE TABLE, membuat tabel Anggota dengan tiga kolom
 
 ``` 
+
 CREATE TAVLE Anggota (
   ID_Anggota INT,
   Nama VARCHAR(100)
