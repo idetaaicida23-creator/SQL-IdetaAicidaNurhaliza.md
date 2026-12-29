@@ -51,17 +51,30 @@ module.exports = {
   variants: {},
   plugins: [],
 };
-code snippet 2 — Persiapan Lingkungan Node.js & NPMBashnode --version
+```
+
+### code snippet 2 — Persiapan Lingkungan Node.js & NPM
+```
+node --version
 npm --version
 mkdir proyek-tailwind
 cd proyek-tailwind
 npm init -y
-code snippet 3 — Instalasi Dependensi via NPMBashnpm install -D tailwindcss@latest
+```
+
+### code snippet 3 — Instalasi Dependensi via NPM
+```
+npm install -D tailwindcss@latest
 npm install -D postcss@latest
 npm install -D autoprefixer@latest
 npm install -D tailwindcss@latest postcss@latest autoprefixer@latest
 npm list --depth=0
-code snippet 4 — Direktif CSS & Komponen KustomCSS@tailwind base;
+```
+
+### code snippet 4 — Direktif CSS & Komponen Kustom
+
+```
+@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
@@ -70,11 +83,18 @@ code snippet 4 — Direktif CSS & Komponen KustomCSS@tailwind base;
     @apply px-4 py-2 bg-blue-600 text-white rounded;
   }
 }
-code snippet 5 — Tailwind CLI & Penggunaan CDNBashnpx tailwindcss -o tailwind.css
+```
+
+### code snippet 5 — Tailwind CLI & Penggunaan CDN
+
+```
+npx tailwindcss -o tailwind.css
 npx tailwindcss -o tailwind.css --watch
 npx tailwindcss -i ./src/tailwind.css -o ./dist/tailwind.css
 npx tailwindcss -i ./src/tailwind.css -c ./tailwind.config.js -o ./dist/tailwind.css
 NODE_ENV=production npx tailwindcss -i ./src/tailwind.css -o ./dist/tailwind.css --minify
+```
+```
 HTML<link href="[https://unpkg.com/tailwindcss](https://unpkg.com/tailwindcss)@^2/dist/tailwind.min.css" rel="stylesheet">
 
 <h1 class="text-blue-500 text-2xl">Belajar Tailwind CSS</h1>
@@ -89,4 +109,22 @@ HTML<link href="[https://unpkg.com/tailwindcss](https://unpkg.com/tailwindcss)@^
   <h1 class="text-2xl font-bold text-blue-700">Perpustakaan Digital</h1>
   <p class="text-gray-700">Temukan berbagai koleksi buku di sini.</p>
 </div>
-Security and PrivacySaat menggunakan tautan CDN pihak ketiga, pastikan sumbernya tepercaya dan pertimbangkan kebijakan keamanan konten (Content Security Policy / SRI) pada lingkungan produksi.Pada proyek build lokal, pastikan purge hanya memindai berkas sumber proyek agar tidak menyertakan komentar atau data sensitif ke dalam hasil CSS.Technical SummaryAlur kerja standar Tailwind CSS v2 berbasis NPM adalah: inisialisasi proyek (npm init -y), pasang dependensi dev (tailwindcss, postcss, autoprefixer), buat tailwind.config.js (npx tailwindcss init), cantumkan direktif @tailwind pada stylesheet, lalu bangun berkas CSS melalui PostCSS atau Tailwind CLI (--watch saat pengembangan dan --minify untuk rilis).SpecificationsAspekSpesifikasiFrameworkTailwind CSS v2Runtime PrasyaratNode.js >= 12.13.0, NPMKonfigurasi Purge (v2)purge: [...] di tailwind.config.jsPerintah CLInpx tailwindcss -i ... -o ...Distribusi CDNhttps://unpkg.com/tailwindcss@^2/dist/tailwind.min.cssCompatibilityTeknologi / LingkunganStatusCatatanHTML5 & JavaScriptDidukung penuhClass utility diterapkan langsung ke markup/DOMPostCSS & AutoprefixerDidukung penuhMenambahkan vendor prefix lintas browserNode.js (v12.13.0+)DidukungDiperlukan untuk CLI dan build lokalBrowser ModernDidukung penuhTermasuk dukungan prefix via AutoprefixerCDN (Prototyping)Didukung dengan batasTidak mendukung kustomisasi penuh tailwind.config.js / @applyReferenceTailwind Labs. (n.d.). Installation - Tailwind CSS. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/installation
+```
+
+## Security and Privacy
+- Saat menggunakan tautan CDN pihak ketiga, pastikan sumbernya tepercaya dan pertimbangkan kebijakan keamanan konten (Content Security Policy / SRI) pada lingkungan produksi.
+- Pada proyek build lokal, pastikan purge hanya memindai berkas sumber proyek agar tidak menyertakan komentar atau data sensitif ke dalam hasil CSS.
+
+## Technical Summary
+Alur kerja standar Tailwind CSS v2 berbasis NPM adalah: inisialisasi proyek (```npm init -y```), pasang dependensi dev (```tailwindcss, postcss, autoprefixer```), buat ```tailwind.config.js``` (npx tailwindcss init), cantumkan direktif ```@tailwind``` pada stylesheet, lalu bangun berkas CSS melalui PostCSS atau Tailwind CLI (```--watch``` saat pengembangan dan ```--minify``` untuk rilis).
+
+## Specifications
+|Aspek|Spesifikasi|
+|---------|--------|
+
+|Framework|Tailwind CSS v2|
+|Runtime Prasyarat|Node.js >= 12.13.0, NPM|
+|Konfigurasi Purge (v2)purge: [...] di tailwind.config.jsPerintah CLInpx tailwindcss -i ... -o ...Distribusi CDNhttps://unpkg.com/tailwindcss@^2/dist/tailwind.min.cssCompatibilityTeknologi / LingkunganStatusCatatanHTML& JavaScriptDidukung penuhClass utility diterapkan langsung ke markup/DOMPostCSS & AutoprefixerDidukung penuhMenambahkan vendor prefix lintas browserNode.js (v12.13.0+)DidukungDiperlukan untuk CLI dan build lokalBrowser ModernDidukung penuhTermasuk dukungan prefix via AutoprefixerCDN (Prototyping)Didukung dengan batasTidak mendukung kustomisasi penuh tailwind.config.js / @apply
+
+## Reference
+- Tailwind Labs. (n.d.). Installation - Tailwind CSS. Tailwind CSS v2 Documentation. https://v2.tailwindcss.com/docs/installation
