@@ -71,8 +71,8 @@ void main() {
 Setiap program Dart dimulai dari fungsi utama ```void main()```. Fungsi ```print()``` digunakan untuk mencetak teks atau hasil ekspresi ke konsol standar. Variabel dapat dideklarasikan menggunakan kata kunci var yang tipenya disimpulkan otomatis oleh kompiler (type inference).
 
 ## Spesifications
-- Paradigma: Berorientasi Objek (Object-Oriented Programming
-- )Ekstensi File Sumber: ```.dart```
+- Paradigma: Berorientasi Objek (Object-Oriented Programming)
+- Ekstensi File Sumber: ```.dart```
 - Fungsi Utama: ```void main()```
 - Output Standar: ```print()```
 - Tipe Kompilasi: Kompilasi ke kode native, JavaScript, dan WebAssembly
