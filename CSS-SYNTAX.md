@@ -23,31 +23,47 @@ CSS Syntax merupakan aturan penulisan kode CSS. Sebuah aturan CSS terdiri dari d
 
 ### code snippet 1
 Selector `p` digunakan untuk mengubah warna teks paragraf menjadi biru.
-```css
+```
 p {
   color: blue;
 }
 ```
 
-### code snippet 2Mengubah warna judul menjadi merah dan meletakkannya di tengah.CSSh1 {
+### code snippet 2
+Mengubah warna judul menjadi merah dan meletakkannya di tengah.CSS
+
+```
+h1 {
   color: red;
   text-align: center;
 }
 ```
 
-### code snippet 3Mengatur tampilan elemen HTML yang memiliki class judul.CSS.judul {
+### code snippet 3
+Mengatur tampilan elemen HTML yang memiliki class judul.
+
+```
+judul {
   font-size: 24px;
   color: green;
 }
 ```
 
-### code snippet 4Mengatur latar belakang dan jarak bagian elemen yang memiliki ID utama.CSS#utama {
+### code snippet 4
+Mengatur latar belakang dan jarak bagian elemen yang memiliki ID utama.
+
+```
+#utama {
   background-color: lightblue;
   padding: 20px;
 }
 ```
 
-### code snippet 5Mengatur warna latar belakang, warna teks, ukuran tulisan, dan garis tepi tombol.CSSbutton {
+### code snippet 5
+Mengatur warna latar belakang, warna teks, ukuran tulisan, dan garis tepi tombol.
+
+```
+button {
   background-color: blue;
   color: white;
   font-size: 16px;
@@ -62,7 +78,21 @@ Gunakan penamaan class dan ID yang deskriptif namun tidak mengekspos informasi s
 Urutan spesifisitas dasar pada contoh ini: ID selector (#utama) memiliki bobot lebih tinggi daripada class selector (.judul), yang lebih tinggi daripada type selector (p, h1, button).
 
 ## Specifications
-|AspekSpesifikasiPemisah Property–ValueTitik dua (:)Pemisah DeklarasiTitik koma (;)Pembungkus BlokKurung kurawal ({ })Prefix Class SelectorTitik (.)Prefix ID SelectorTanda pagar (#)CompatibilityTeknologi / LingkunganStatusCatatanType / Element SelectorDidukung penuhKompatibel di semua versi CSS dan browserClass Selector (.class)Didukung penuhDapat dipakai berulang pada banyak elemenID Selector (#id)Didukung penuhIdealnya unik per halaman HTMLPreprocessor (Sass/SCSS)DidukungMengadopsi sintaks blok dan selektor yang selaras
+|Aspek|Spesifikasi|
+|---------|--------|
+|Pemisah Property–Value|Titik dua (```:```)|
+|Pemisah Deklarasi|Titik koma (```;```)|
+|Pembungkus Blok|Kurung kurawal (```{ }```)|
+|Prefix Class Selector|Titik (```.```)|
+|Prefix ID Selector|Tanda pagar (```#```)|
+
+## Compatibility
+|Teknologi / Lingkungan|Status|Catatan|
+|--------|---------|--------|
+|Type / Element Selector|Didukung penuh|Kompatibel di semua versi CSS dan browser|
+|Class Selector (```.class```)|Didukung penuh|Dapat dipakai berulang pada banyak elemen|
+|ID Selector (```#id```)|Didukung penuh|Idealnya unik per halaman HTML|
+|Preprocessor (Sass/SCSS)|Didukung|Mengadopsi sintaks blok dan selektor yang selaras|
 
 ## Reference
 - Mozilla Developer Network. (2024). CSS syntax. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/CSS/Syntax
