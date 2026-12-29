@@ -15,29 +15,31 @@ SQL (Structured Query Language) adalah bahasa standar untuk menyimpan,memanipula
 ### 5 Contoh SQL HOME: SELECT * FROM Customers;
 1. Menampilkan seluruh kolom dan data dari tabel Mahasiswa.
 
-SELECT * FROM Mahasiswa;
+``` SELECT * FROM Mahasiswa; ```
 
 2. Menampilan kolom Nama saja.
 
-SELECT Nama FROM Mahasiswa;
+``` SELECT Nama FROM Mahasiswa; ``` 
 
 3. Menampilkan data mahasiswa berdasarkan NIM tertentu.
   
-SELECT * FROM Mahasiswa
-
+```
+SELECT * FROM Mahasiswa 
 WHERE NIM = '1251170019'
+``` 
 
 4. Menambahkan satu data mahasiswa ke dalam tabel.
 
+``` 
 INSERT INTO Mahasiswa (NIM, Nama)
-
 VALUES ('1251170019' , 'Ian');
+``` 
 
 5. Mengurutkan data mahasiswa berdasarkan nama dari A sampai Z
- 
+``` 
 SELECT * FROM Mahasiswa
-
 ORDER BY Nama ASC;
+``` 
 
 ## SQL INTRO
 SQL INTRO (Structured Query Language) bahasa standar untuk mengakses,memanipulasi basis data, menjadi standar dari American National Standards Institute (ANSI) pada tahun 1986,dan dari Organisasi Internasional untuk Standardisasi (ISO) di 1987.
@@ -82,39 +84,38 @@ Catatan, juga disebut baris, adalah setiap entri individual yang ada dalam sebua
 ### 5 Contoh SQL INTRO:
 1. Membuat database baru bernama Perpustakaan
 
-CREATE DATABASE Perpustakaan;
+``` CREATE DATABASE Perpustakaan;``` 
 
 2. Me,buat tabel Buku dengan tiga kolom
 
-   
+``` 
 CREATE TABLE Buku (
-
   ID_Buku INT,
-  
   Judul VARCHAR(100)
-  
-  Penulis VARCHAR(50)
-  
+  Penulis VARCHAR(50) 
 );
+``` 
 
 3. Memasukkan data buku ke dalam tabel
-
+``` 
 INSERT INTO Buku (ID_Buku, Judul, Penulis)
-
 VALUES (1, 'Hujan' , 'Tere Liye' );
+``` 
 
 4. Memperbarui nama penulis berdasarkan ID buku
 
+``` 
 UPDATE Buku
-
 SET Penulis = 'Tere Liye'
-
 WHERE ID_Buku = 1;
+``` 
 
 5. Menghapus data buku dengan ID 1
 
+``` 
 DELETE FROM Buku 
 WHERE ID_Buku = 1;
+``` 
 
 ## SQL SYNTAX
 Sebagian besar tindakan yang perlu Anda lakukan pada database dilakukan dengan pernyataan SQL.Pernyataan SQL terdiri dari kata kunci yang mudah dipahami.Pernyataan SQL berikut memilih semua catatan dari tabel bernama "Customers":
@@ -141,40 +142,37 @@ Titik koma adalah cara standar untuk memisahkan setiap pernyataan SQL dalam basi
 ### 5 Contoh  SQL SYNTAX:
 1. SELECT, mengambil seluruh data dari tabel Buku
 
-SELECT * FROM Buku;
+ ``` SELECT * FROM Buku;``` 
 
 2. INSERT INTO, memasukkan data buku ke dalam tabel Buku
 
+``` 
 INSERT INTO Buku (ID_Buku, Judul, Penulis)
-
 VALUES (2, 'Bumi', 'Tere Liye');
+``` 
 
 3. UPDATE, mengubah judul buku dengan ID 2
-
+   
+``` 
 UPDATE Buku
-
 SET Judul = 'Bumi Manusia'
-
 WHERE ID_Buku = 2;
+``` 
 
 4. DELETE, menghapus data bedasarkan ID buku
 
+``` 
 DELETE FROM Buku 
-
 WHERE ID_Buku = 2;
-
+``` 
 5. CREATE TABLE, membuat tabel Anggota dengan tiga kolom
 
+``` 
 CREATE TAVLE Anggota (
-
   ID_Anggota INT,
-
   Nama VARCHAR(100)
-
   Alamat VARCHAR(150)
-
 );
-
-
+``` 
 
 
