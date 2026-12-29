@@ -102,6 +102,7 @@ Dart menggunakan tipe data statis yang tegas. Setiap variabel dapat diberi tipe 
 
 ## Compability
 |Teknologi / Target|Status Kompatibilitas|Keterangan|
+|--------|--------|--------|
 |Flutter|Didukung Penuh|Bahasa pemrograman utama Flutter|
 |Android & iOS|Didukung|Melalui Flutter ke kode native|
 |Web (JS / WebAssembly)|Didukung|Kompilasi langsung untuk browse|
