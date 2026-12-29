@@ -117,4 +117,5 @@ Java menggunakan sistem tipe data statis (statically typed), artinya setiap vari
 |Bahasa C++ / C#|	Kompatibel secara konseptual	|Kemiripan sintaks memudahkan migrasi pengembang|
 
 ## Reference
+- Oracle. (2024). About Java Technology. Oracle Documentation. https://www.oracle.com/java/
 - W3Schools. (2024). Java Introduction. Refsnes Data. https://www.w3schools.com/java/java_intro.asp
