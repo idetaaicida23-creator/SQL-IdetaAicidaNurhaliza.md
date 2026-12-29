@@ -12,6 +12,7 @@
 Dart adalah bahasa Flutter, yang membangun aplikasi untuk Android, iOS, web, dan desktop dari satu basis kode.Dart mudah dibaca jika Anda bisa JavaScript, Java, C#, atau Kotlin.
 Null safety dan sistem tipe yang kuat menemukan banyak kesalahan sebelum program berjalan.
 ### 5 Contoh DART HOME:
+
 1. Menampilkan tulisan Hello World
 
 ``` 
@@ -21,7 +22,7 @@ void main() {
 ``` 
 
 2. Menampilkan nama ke layar
-
+```
 void main() {
 
   print('Nama saya Aicida');
@@ -35,6 +36,7 @@ void main() {
   print(10 + 5);
   
 }
+```
 
 4. Menyimpan nama dalam variabel dan menampilkannya
 
