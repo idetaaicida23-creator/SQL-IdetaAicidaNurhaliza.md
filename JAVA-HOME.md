@@ -77,10 +77,9 @@ public class Main {
 
 ## Security and Privacy
 - Saat menggunakan editor Java online, hindari memasukkan data sensitif atau kredensial pribadi (seperti kata sandi atau kunci API) ke dalam kode karena eksekusi berlangsung di server pihak ketiga.
-
 - Java secara bawaan memiliki mekanisme sandboxing dan pengelolaan memori otomatis yang membantu mengurangi risiko kerentanan memori seperti buffer overflow.
 
-- ## Technical Summary
+## Technical Summary
 Java menggunakan pendekatan hibrida antara kompilasi dan interpretasi. Kode sumber berekstensi .java dikompilasi menjadi bytecode (.class), yang kemudian dieksekusi oleh Java Virtual Machine (JVM). Untuk pembelajaran awal, editor online langsung menangani proses kompilasi dan eksekusi di belakang layar.
 
 ## Spesifications
