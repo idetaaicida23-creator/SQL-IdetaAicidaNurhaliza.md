@@ -13,12 +13,12 @@ Dart adalah bahasa Flutter, yang membangun aplikasi untuk Android, iOS, web, dan
 Null safety dan sistem tipe yang kuat menemukan banyak kesalahan sebelum program berjalan.
 ### 5 Contoh DART HOME:
 1. Menampilkan tulisan Hello World
-   
-void main() {
 
+``` 
+void main() {
   print('Hello World');
-  
 }
+``` 
 
 2. Menampilkan nama ke layar
 
