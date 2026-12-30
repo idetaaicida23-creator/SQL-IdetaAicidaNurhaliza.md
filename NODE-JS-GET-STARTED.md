@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Node.js GET STARTED"
 group: "Node.js Programming"
 sorts: 3
-terms: "programming"
+terms: "runtime"
 owner: "Ideta Aicida Nurhaliza"
 description: "Panduan langkah awal mengunduh dan menginstal Node.js LTS, verifikasi PATH, menjalankan skrip, serta membuat server HTTP sederhana."
 ---
