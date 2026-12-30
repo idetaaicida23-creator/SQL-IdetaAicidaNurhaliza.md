@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Node.js INTRO"
 group: "Node.js Programming"
 sorts: 2
-terms: "programming"
+terms: "runtime"
 owner: "Ideta Aicida Nurhaliza"
 description: "Dokumentasi mengenai runtime Node.js berbasis V8, pemrograman asinkron, siklus rilis LTS, kegunaan utama, serta contoh sintaks dasar."
 ---
