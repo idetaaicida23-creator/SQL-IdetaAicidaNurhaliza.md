@@ -49,7 +49,7 @@ console.log(luas);
 ### code snippet 4
 Membuat dan memanggil fungsi untuk menampilkan pesan.
 
-````
+```
 function salam() {
   console.log("Selamat datang!");
 }
