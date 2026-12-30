@@ -55,6 +55,7 @@ function salam() {
 }
 
 salam();
+
 ```
 
 ### code snippet 5
