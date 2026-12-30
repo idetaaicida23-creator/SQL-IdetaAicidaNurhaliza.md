@@ -44,6 +44,7 @@ MariaDB memiliki berbagai fitur yang membantu pengguna dalam mengelola database.
 
 MariaDB juga dapat digunakan untuk aplikasi berbasis web dan dihubungkan dengan berbagai bahasa pemrograman, seperti Java, Python, C, C++, dan Node.js.
 
+
 ### 5 Contoh MariaDB
 
 1. Membuat database  untuk menyimpan data perpustakaan
