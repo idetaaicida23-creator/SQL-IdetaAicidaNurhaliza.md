@@ -101,9 +101,9 @@ SET judul = 'Sang Pemimpi'
 WHERE id = 1;
 ```
 
-## Security and Privacy ​
-- Amankan akun root dan akun administratif dengan kata sandi yang kuat serta terapkan prinsip least privilege untuk setiap pengguna basis data. ​
-- Gunakan parameterized queries pada aplikasi (Java, Python, Node.js, C/C++) untuk mencegah SQL injection, serta batasi akses jaringan server MariaDB hanya ke host yang diizinkan. ​
+## Security and Privacy
+- Amankan akun root dan akun administratif dengan kata sandi yang kuat serta terapkan prinsip least privilege untuk setiap pengguna basis data.
+- Gunakan parameterized queries pada aplikasi (Java, Python, Node.js, C/C++) untuk mencegah SQL injection, serta batasi akses jaringan server MariaDB hanya ke host yang diizinkan.​
 
 ## Technical Summary 
 ​Alur kerja operasional MariaDB dimulai dari instalasi paket server/klien (apt atau brew), pengaktifan layanan (systemctl start mariadb), autentikasi melalui klien mariadb -u <user> -p, lalu eksekusi pernyataan DDL (CREATE DATABASE, CREATE TABLE) dan DML (INSERT, SELECT, UPDATE).
@@ -126,7 +126,7 @@ WHERE id = 1;
 |Java, Python, C, C++, Node.js|Didukung penuh|Terhubung melalui driver / konektor standar|
 |Aplikasi berbasis MySQL|Kompatibel tinggi|Dirancang meneruskan kompatibilitas ekosistem MySQL|
 
-## Reference ​
-- MariaDB Foundation. (n.d.). MariaDB documentation. MariaDB. https://mariadb.com/docs 
+## Reference
+- MariaDB Foundation. (n.d.). MariaDB documentation. MariaDB. https://mariadb.com/docs
 
 
