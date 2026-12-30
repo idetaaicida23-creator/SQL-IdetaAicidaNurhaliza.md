@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Node.js HOME"
 group: "Node.js Programming"
 sorts: 1
-terms: "programming"
+terms: "runtime"
 owner: "Ideta Aicida Nurhaliza"
 description: "Dokumentasi pengenalan dasar Node.js, arsitektur event-driven non-blocking, modul bawaan, NPM, serta contoh kode awal."
 ---
